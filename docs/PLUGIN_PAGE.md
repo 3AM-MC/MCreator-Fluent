@@ -4,15 +4,14 @@ A Microsoft Fluent Design-inspired theme for MCreator, available in **Fluent Lig
 
 MCreator Fluent gives the editor a calmer, more modern look: rounded controls, clean flat surfaces, soft mica-style background artwork, and a matching set of redrawn icons. The two themes share the same layout and simply swap palettes, so switching between light and dark feels consistent.
 
-## What you get
+## Why use this Theme
 
-- **Fluent Light and Fluent Dark** themes
-- Rounded buttons, inputs, tabs, checkboxes, and scrollbars
-- Soft blue-purple mica-style backgrounds for both themes
-- Redesigned line icons and rounded card icons for workspace elements
-- Distinct icons for mod loaders and resource pack actions
-- Matching code editor palettes and Blockly styling
-- No runtime options, no network requests
+- **Two complete looks** — Fluent Light for bright workspaces and Fluent Dark for low-light sessions; switching keeps the same layout.
+- **A cleaner, softer interface** — rounded buttons, inputs, tabs, checkboxes, and scrollbars give MCreator a modern Fluent feel without changing how you work.
+- **Mica-inspired depth** — soft blue-purple artwork behind the editor adds visual depth while staying out of the way.
+- **Clearer icons** — redrawn line icons, rounded card icons for workspace elements, and distinct icons for mod loaders and resource pack actions make things easier to recognize at a glance.
+- **Cohesive editing areas** — matching code editor palettes and Blockly styling keep the whole workspace consistent, from dialogs to procedures.
+- **Lightweight and quiet** — no runtime options and no network requests; install, pick a theme, and go.
 
 ## Screenshots
 
