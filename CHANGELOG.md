@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.0-0.1.7.612-beta
+
+### Changes
+- Restored the blue-purple mica artwork for both light and dark themes while keeping the top band of the artwork faded into the panel surface color, so the workspace keeps its color contrast without bringing back the hard toolbar band.
+
 ## 2026.0-0.1.6.607-beta
 
 ### Changes
