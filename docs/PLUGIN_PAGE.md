@@ -10,6 +10,7 @@ MCreator Fluent gives the editor a calmer, more modern look: rounded controls, c
 - **A cleaner, softer interface** — rounded buttons, inputs, tabs, checkboxes, and scrollbars give MCreator a modern Fluent feel without changing how you work.
 - **Mica-inspired depth** — soft blue-purple artwork behind the editor adds visual depth while staying out of the way.
 - **Clearer icons** — redrawn line icons, rounded card icons for workspace elements, and distinct icons for mod loaders and resource pack actions make things easier to recognize at a glance.
+- **Friendlier with community plugins** — common third-party element types, such as JEI recipes and information, anvil recipes, loot modifiers, configuration elements, and procedure tools, also get matching Fluent card icons instead of clashing default icons.
 - **Cohesive editing areas** — matching code editor palettes and Blockly styling keep the whole workspace consistent, from dialogs to procedures.
 - **Lightweight and quiet** — no runtime options and no network requests; install, pick a theme, and go.
 
