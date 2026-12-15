@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.0-0.1.6.607-beta
+
+### Changes
+- Gave the material, ore, tool, armor, and wood pack menu icons distinct Fluent glyphs in both themes.
+- Replaced the saturated theme artwork with low-saturation mica backgrounds that match the panel surface color, softening the top-right toolbar band in both themes.
+
 ## 2026.0-0.1.5.592-beta
 
 ### Fixes
