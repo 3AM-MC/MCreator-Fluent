@@ -10,6 +10,8 @@
     "CheckBox.arc": "4",
     "RadioButton.arc": "4",
     "ProgressBar.arc": "999",
+    "ProgressBar.selectionForeground": "#1B1B1B",
+    "ProgressBar.selectionBackground": "#1B1B1B",
     "Spinner.arc": "8",
     "TextComponent.arc": "8",
     "Component.focusWidth": "1",

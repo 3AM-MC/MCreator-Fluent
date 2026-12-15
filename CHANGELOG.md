@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.0-0.1.8.624-beta
+
+### Fixes
+- Made light-theme progress bar percentage labels readable on yellow generator coverage bars by switching them to dark text.
+- Removed the dashed-square placeholder behind dynamically generated mod element previews by turning the shared empty tile into a rounded two-layer card, so block, item, recipe, command, tab, and procedure previews sit on a clean Fluent plate.
+- Added Fluent rounded preview bases for generated procedure icons in both themes, keeping the content-driven trigger, block, and return colorization.
+
 ## 2026.0-0.1.7.612-beta
 
 ### Changes
