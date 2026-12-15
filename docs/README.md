@@ -2,7 +2,7 @@
 
 MCreator Fluent restyles MCreator with the Microsoft Fluent Design language.
 It ships two themes, **Fluent Light** and **Fluent Dark**, with rounded controls,
-semi-transparent surfaces, soft mica-style backgrounds, redrawn line icons,
+crisp surfaces, soft mica-style backgrounds, redrawn line and card icons,
 matching code editor palettes and Blockly styling.
 
 ## Supported versions
@@ -39,8 +39,8 @@ URL when a local distribution is not already cached.
 
 The theme includes simulated mica backgrounds. MCreator picks one of the
 backgrounds at startup when Preferences > Background > Background source is set
-to `All` (the default) or `Current theme`. Translucent panels are simulated with
-semi-transparent theme colors, and MCreator's automatic overlay keeps the artwork
+to `All` (the default) or `Current theme`. Swing surfaces use solid Fluent colors
+for stable repainting, and MCreator's automatic overlay keeps the artwork
 subtle. This is a visual approximation: the Swing interface does not blur the
 desktop or window content behind it.
 
