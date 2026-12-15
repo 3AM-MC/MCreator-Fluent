@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.0-0.1.4.589-beta
+
+### New Content
+- Added Fluent card icons for common plugin mod element types: JEI recipe, JEI recipe type, JEI information, Anvil recipe, Loot modifier, Configuration, Procedure rename, and Blockly loot table.
+
+### Changes
+- Added colored rounded tile backgrounds to the Forge, NeoForge, Fabric, and Quilt loader icons in both themes.
+
 ## 2026.0-0.1.3.564-beta
 
 ### Changes
