@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026.0-0.1.3.564-beta
+
+### Changes
+- Restyled Blockly toolbox category hover and selection states with theme-aware surfaces and labels.
+- Changed focused tabs to a hover-tinted surface with a thin accent underline instead of a solid accent fill.
+- Reduced focus outlines to a single hairline and toned down the workspace add tile to dark glass surfaces.
+- Added custom Forge, NeoForge, Fabric, and Quilt loader icons.
+- Added redrawn Open workspace and Import from file icons for both light and dark themes.
+- Deepened light-theme mod element card colors for clearer separation on light backgrounds.
+
+### Fixes
+- Fixed the Blockly toolbox staying light in the dark theme.
+- Fixed invisible Open workspace and Import from file icons on the light home screen.
+- Fixed all mod loaders sharing the same cube icon.
+
 ## 2026.0-0.1.2.502-beta
 
 ### New Content

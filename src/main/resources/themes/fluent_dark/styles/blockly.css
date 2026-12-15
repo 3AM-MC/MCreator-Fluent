@@ -44,8 +44,8 @@ body {
 }
 
 .blocklyToolbox {
-    background-color: rgba(32, 32, 32, 0.84);
-    color: var(--foregroundColor);
+    background-color: rgba(32, 32, 32, 0.84) !important;
+    color: var(--foregroundColor) !important;
     border-right: 1px solid rgba(255, 255, 255, 0.10);
     -webkit-backdrop-filter: blur(18px) saturate(140%);
     backdrop-filter: blur(18px) saturate(140%);
@@ -54,6 +54,32 @@ body {
 .blocklyToolboxCategoryContainer {
     outline: none;
     padding: 2px 6px;
+}
+
+.blocklyToolboxCategoryGroup {
+    padding: 4px 0;
+}
+
+.blocklyToolboxCategory {
+    background-color: transparent !important;
+    color: var(--foregroundColor) !important;
+    border-radius: 6px;
+}
+
+.blocklyToolboxCategory:not(.blocklyToolboxSelected):hover,
+.blocklyToolboxCategoryContainer:hover {
+    background-color: rgba(255, 255, 255, 0.07) !important;
+}
+
+.blocklyToolboxCategory.blocklyToolboxSelected,
+.blocklyToolboxSelected .blocklyToolboxCategory {
+    background-color: rgba(96, 205, 255, 0.16) !important;
+    border-radius: 6px;
+}
+
+.blocklyToolboxSelected .blocklyToolboxCategoryLabel,
+.blocklyToolboxCategoryLabel {
+    color: var(--foregroundColor) !important;
 }
 
 .blocklyTreeRow {
