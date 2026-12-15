@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.0-0.1.5.592-beta
+
+### Fixes
+- Fixed the Blockly toolbox staying light in dark mode on MCreator 2026.1 by styling the legacy toolbox, category row, and label classes alongside the 2026.3 Blockly classes.
+- Styled legacy Blockly menus and selected category labels for both light and dark themes.
+
 ## 2026.0-0.1.4.589-beta
 
 ### New Content
